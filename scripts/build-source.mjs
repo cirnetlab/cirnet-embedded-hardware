@@ -64,7 +64,7 @@ function sourceFiles() {
       for (const entry of readdirSync(path)) add(`${name}/${entry}`)
       return
     }
-    if (!stat.isFile() || (parts.length > 1 && !allowed.has(extname(name)) && basename(name) !== '.gitkeep')) {
+    if (!stat.isFile() || (parts.length > 1 && !allowed.has(extname(name)) && name !== 'LICENSES/GPL-3.0.txt' && basename(name) !== '.gitkeep')) {
       throw new Error(`Unexpected product source file: ${name}`)
     }
     size += stat.size
@@ -74,7 +74,7 @@ function sourceFiles() {
     files.set(name, bytes)
   }
 
-  for (const name of ['LICENSE', 'README.md', 'VERSION', 'rtl', 'verification', 'docs', 'integration']) add(name)
+  for (const name of ['LICENSE', 'LICENSING.md', 'LICENSES/GPL-3.0.txt', 'README.md', 'VERSION', 'rtl', 'verification', 'docs', 'integration']) add(name)
   for (const required of ['rtl/experiment-controller/top.v', 'rtl/instrument/top.v',
     'verification/rtl/tb_lab_first_control.v', 'verification/rtl/tb_permit_matrix.v']) {
     if (!files.has(required)) throw new Error(`Missing required source: ${required}`)

@@ -88,6 +88,9 @@ test('builds a deterministic candidate with a complete source-only inventory', (
   assert.ok(!files.some(file => /\.(?:py|pyc|whl|exe|dll)$/i.test(file)))
   assert.ok(files.includes('rtl/experiment-controller/top.v'))
   assert.ok(files.includes('rtl/instrument/top.v'))
+  for (const name of ['LICENSE', 'LICENSING.md', 'LICENSES/GPL-3.0.txt']) {
+    assert.ok(files.includes(name), `Missing licensing document: ${name}`)
+  }
   assert.ok(files.includes('verification/rtl/tb_lab_first_control.v'))
   assert.ok(files.includes('verification/rtl/tb_permit_matrix.v'))
   const metadata = spawnSync('tar', ['-xOf', archive, 'fpga-artifact.json'], { encoding: 'utf8' })
