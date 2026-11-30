@@ -1,6 +1,6 @@
 # Licensing — cirnet-embedded-hardware
 
-The [CIRNETLAB organization policy](https://github.com/cirnetlab/.github/blob/main/LICENSING.md) and [LICENSE](LICENSE) apply to eligible new original first-party material from 2026-11-25. Existing valid grants through revision `4c3b91ebbb4097ba2d905edfcb23dffb8462fc90` and third-party rights remain unaffected. Historical GPLv3 text is preserved verbatim in LICENSE after the proprietary notice and in its existing separate file. Multiple texts do not establish dual licensing.
+The [CIRNETLAB organization policy](https://github.com/cirnetlab/.github/blob/main/LICENSING.md) and [LICENSE](LICENSE) apply to eligible new original first-party material from 2026-11-25. Existing valid grants through revision `4c3b91ebbb4097ba2d905edfcb23dffb8462fc90` and third-party rights remain unaffected. Historical GPLv3 text is preserved in [LICENSES/GPL-3.0.txt](LICENSES/GPL-3.0.txt). Multiple texts do not establish dual licensing.
 
 ## Component scope and release checks
 
